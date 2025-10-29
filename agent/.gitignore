@@ -1,0 +1,64 @@
+# Build outputs
+index.cjs
+index.js
+index.d.ts
+dist
+build
+
+# Dependencies
+node_modules
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Build tools
+.turbo
+**/.turbo
+**/.eslintcache
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.ipynb_checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+.cache/
+
+# LangGraph
+/claude
+.langgraph_api
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/

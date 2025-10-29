@@ -1,0 +1,45 @@
+# Build outputs
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+.cache/
+
+# Claude Code
+.claude/
+
+# LangGraph
+.langgraph_api
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# LinkedIn post creator zip
+linkedin-post-creator.zip
