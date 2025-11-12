@@ -158,6 +158,8 @@ Update the `model` configurable in the LangGraph configuration or `.env`:
 - Format: `provider/model-name` (e.g., `openai/gpt-4o`)
 - Install corresponding package: `yarn add @langchain/openai`
 
+**Note:** Gemini models' temperature values can be adjusted from ai.dev (ai.dev'den Gemini modellerinin temperature değerleri değiştirilebiliyor)
+
 ### Customizing Prompts
 
 Modify `SYSTEM_PROMPT_TEMPLATE` in `src/react_agent/prompts.ts` or override via configuration in LangGraph Studio.
